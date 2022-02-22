@@ -1,1 +1,3 @@
-Welcome to the capd wiki!
+# CAPD Development
+
+This wiki is for tracking notes on CAPD design and development.
